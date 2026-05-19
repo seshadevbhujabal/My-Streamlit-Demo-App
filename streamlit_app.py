@@ -1,5 +1,5 @@
 import streamlit as st
 
-st.title('🎈 App Name')
+st.title('🎈 My Streamlit App')
 
-st.write('Hello world!')
+st.write('Hello, Welcome to My App!')
